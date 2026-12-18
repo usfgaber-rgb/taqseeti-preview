@@ -1,0 +1,32 @@
+[
+  {
+    "sha": "f444718",
+    "message": "Source accf47fc: setupPrinter (SetPrinter level 9) + DMPAPER_ENV_DL fix + /utf-8",
+    "author": "Usf Gaber",
+    "date": "2026-12-18T15:38:30+02:00"
+  },
+  {
+    "sha": "\n5c0c99c",
+    "message": "Fix C2065: DMPAPER_DL is not a Windows constant; use DMPAPER_ENV_DL (27)",
+    "author": "Usf Gaber",
+    "date": "2026-12-18T15:35:10+02:00"
+  },
+  {
+    "sha": "\n81613ee",
+    "message": "MSVC: compile with /utf-8 so Arabic literals in native_print.cpp stay intact",
+    "author": "Usf Gaber",
+    "date": "2026-12-18T15:27:39+02:00"
+  },
+  {
+    "sha": "\na5ab00f",
+    "message": "Source e00424dc: native Windows print path sets DL/A4 paper and tray in DEVMODE",
+    "author": "Usf Gaber",
+    "date": "2026-12-18T15:27:18+02:00"
+  },
+  {
+    "sha": "\n2adb8df",
+    "message": "Source 46b06b66: catalog upload to Firebase (items/reps/areas/lines) + print fixes",
+    "author": "Usf Gaber",
+    "date": "2026-12-18T15:21:10+02:00"
+  }
+]
